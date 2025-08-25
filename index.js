@@ -20,7 +20,7 @@ app.use("/uploads", express.static("uploads/"));
 // Connect to the database
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173","https://hrms-frontend-sable-zeta.vercel.app"],
     credentials: true,
   })
 );
